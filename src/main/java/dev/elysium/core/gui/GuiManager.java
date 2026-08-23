@@ -28,9 +28,18 @@ public class GuiManager implements Listener {
         if (!(e.getWhoClicked() instanceof Player player)) return;
         ElysiumGui gui = open.get(player.getUniqueId());
         if (gui == null || !e.getInventory().equals(gui.getInventory())) return;
-        e.setCancelled(true);
-        if (e.getCurrentItem() == null) return;
-        gui.handleClick(e);
+        
+        if (e.getClickedInventory() != null && e.getClickedInventory().equals(gui.getInventory())) {
+            e.setCancelled(true); // Always protect top inventory
+            gui.handleClick(e);
+        } else {
+            // They clicked their own inventory.
+            // Allow normal clicks so they can pick up items to cursor (e.g. for /trangbi)
+            // But cancel shift-clicks so items don't auto-transfer into protected GUI slots.
+            if (e.isShiftClick()) {
+                e.setCancelled(true);
+            }
+        }
     }
 
     @EventHandler
