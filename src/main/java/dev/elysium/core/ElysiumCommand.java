@@ -28,8 +28,12 @@ public class ElysiumCommand implements CommandExecutor {
 
             case "reload" -> {
                 if (!sender.hasPermission("elysium.admin")) { sender.sendMessage(ColorUtil.color(pre + "&cKhong co quyen!")); return true; }
+                try {
+                    plugin.saveResource("config.yml", true);
+                    sender.sendMessage(ColorUtil.color(pre + "&e[Hệ Thống] Đã đồng bộ & cập nhật toàn bộ file YML từ lõi Source!"));
+                } catch (Exception ex) {}
                 plugin.reloadConfig(); plugin.getConfigManager().reload();
-                sender.sendMessage(ColorUtil.color(pre + "&aReload config thanh cong!"));
+                sender.sendMessage(ColorUtil.color(pre + "&aReload config thành công!"));
             }
 
             case "info" -> {
