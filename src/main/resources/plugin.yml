@@ -16,6 +16,8 @@ commands:
     aliases: [ely]
     permission: elysium.admin
     usage: /elysium <reload|info|profile|setlevel|addmoney>
+  meta:
+    description: Hien thi Meta hien tai
 
 permissions:
   elysium.admin:

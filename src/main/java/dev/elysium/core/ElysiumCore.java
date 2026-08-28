@@ -17,6 +17,10 @@ import net.milkbowl.vault.economy.Economy;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.RegisteredServiceProvider;
 import org.bukkit.plugin.java.JavaPlugin;
+import dev.elysium.core.command.MetaCommand;
+
+import dev.elysium.core.meta.MetaManager;
+
 
 public class ElysiumCore extends JavaPlugin {
 
@@ -62,6 +66,7 @@ public class ElysiumCore extends JavaPlugin {
         Bukkit.getPluginManager().registerEvents(playerManager, this);
         Bukkit.getPluginManager().registerEvents(guiManager, this);
         getCommand("elysium").setExecutor(new ElysiumCommand(this));
+        getCommand("meta").setExecutor(new MetaCommand(this));
 
         startAutoSave();
 

@@ -129,6 +129,11 @@ public final class CoreAPI {
     public static int    getCurrentSeason() { return core.getSeasonManager().getCurrentSeason(); }
     public static String getSeasonName()    { return core.getSeasonManager().getSeasonName(); }
 
+    // ── Meta Rotation ─────────────────────────────────────────────────────────
+    public static String getMetaSeasonName() { return core.getMetaManager().getCurrentSeason(); }
+    public static double getMetaMultiplier(String key) { return core.getMetaManager().getMultiplier(key); }
+    public static java.util.Map<String, Double> getAllMetaMultipliers() { return core.getMetaManager().getAllMultipliers(); }
+
     // ── Server ────────────────────────────────────────────────────────────────
     public static String     getServerName() { return core.getConfigManager().getServerName(); }
     public static int        getSeason()     { return core.getConfigManager().getSeason(); }

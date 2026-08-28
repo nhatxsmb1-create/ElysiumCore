@@ -1,0 +1,16 @@
+# Elysium - Hệ Thống Xoay Tua Meta (Meta Rotation)
+# Tính năng này cho phép Admin buff/nerf sát thương theo Mùa/Tuần
+# để thay đổi lối chơi của toàn bộ Server.
+
+current-season: "&c&lMÙA 1: HUYẾT NGUYỆT TRỖI DẬY"
+
+multipliers:
+  # Xoay tua theo HỆ (Áp dụng cho Cơ chế/Ngọc của ElysiumItem)
+  BLOOD: 1.5
+  FROST: 0.8
+  
+  # Xoay tua theo PHÁI (Áp dụng cho Vũ khí của ElysiumWeapon)
+  WARRIOR: 1.2
+  MAGE: 0.9
+  ASSASSIN: 1.0
+  RANGER: 1.0
