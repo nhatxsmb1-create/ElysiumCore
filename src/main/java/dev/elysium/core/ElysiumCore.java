@@ -35,6 +35,7 @@ public class ElysiumCore extends JavaPlugin {
     private AchievementManager achievementManager;
     private LeaderboardManager leaderboardManager;
     private SeasonManager      seasonManager;
+    private MetaManager metaManager;
     private Economy            economy;
 
     @Override
@@ -53,6 +54,7 @@ public class ElysiumCore extends JavaPlugin {
         achievementManager = new AchievementManager(this);
         leaderboardManager = new LeaderboardManager(this);
         seasonManager      = new SeasonManager(this);
+        metaManager = new MetaManager(this);
 
         CoreAPI.init(this);
 
@@ -117,5 +119,6 @@ public class ElysiumCore extends JavaPlugin {
     public AchievementManager getAchievementManager(){ return achievementManager; }
     public LeaderboardManager getLeaderboardManager(){ return leaderboardManager; }
     public SeasonManager   getSeasonManager()        { return seasonManager; }
+    public MetaManager getMetaManager() { return metaManager; }
     public Economy         getEconomy()              { return economy; }
                                 }
