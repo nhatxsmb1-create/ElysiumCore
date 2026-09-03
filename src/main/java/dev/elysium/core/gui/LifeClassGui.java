@@ -19,7 +19,7 @@ import java.util.List;
 
 public class LifeClassGui implements Listener {
     private final ElysiumCore plugin;
-    public static final String TITLE = ColorUtil.color("&8&lCHỌN NGHỀ NGHIỆP");
+    public static final String TITLE = ColorUtil.color("&8&lCHá»ŒN NGHá»€ NGHIá»†P");
 
     public LifeClassGui(ElysiumCore plugin) {
         this.plugin = plugin;
@@ -34,11 +34,11 @@ public class LifeClassGui implements Listener {
 
         ElysiumClass current = plugin.getClassManager().getPlayerClass(p);
 
-        // Khai Phá Giả
+        // Khai PhĂ¡ Giáº£
         inv.setItem(11, createClassItem(Material.DIAMOND_PICKAXE, ElysiumClass.FORGER, current));
-        // Lãng Khách
+        // LĂ£ng KhĂ¡ch
         inv.setItem(13, createClassItem(Material.COMPASS, ElysiumClass.FREELANCER, current));
-        // Chiến Thần
+        // Chiáº¿n Tháº§n
         inv.setItem(15, createClassItem(Material.DIAMOND_SWORD, ElysiumClass.STRIKER, current));
 
         p.openInventory(inv);
@@ -54,31 +54,31 @@ public class LifeClassGui implements Listener {
         lore.add("");
         
         if (clazz == ElysiumClass.FORGER) {
-            lore.add(ColorUtil.color("&7* Nghề chuyên dụng cho người cày mỏ."));
-            lore.add(ColorUtil.color("&a+ 200% &7Tốc độ đào mỏ"));
-            lore.add(ColorUtil.color("&a+ Mở khóa 100% &7Tiềm năng Cúp Lắp Ráp"));
-            lore.add(ColorUtil.color("&c- 50% &7Sát thương chiến đấu"));
+            lore.add(ColorUtil.color("&7* Nghá» chuyĂªn dá»¥ng cho ngÆ°á»i cĂ y má»."));
+            lore.add(ColorUtil.color("&a+ 200% &7Tá»‘c Ä‘á»™ Ä‘Ă o má»"));
+            lore.add(ColorUtil.color("&a+ Má»Ÿ khĂ³a 100% &7Tiá»m nÄƒng CĂºp Láº¯p RĂ¡p"));
+            lore.add(ColorUtil.color("&c- 50% &7SĂ¡t thÆ°Æ¡ng chiáº¿n Ä‘áº¥u"));
         } else if (clazz == ElysiumClass.STRIKER) {
-            lore.add(ColorUtil.color("&7* Nghề chuyên dụng đánh Boss đi ải."));
-            lore.add(ColorUtil.color("&a+ 150% &7Sát thương Kỹ năng Vũ khí"));
-            lore.add(ColorUtil.color("&a+ Tối ưu hóa 100% &7Lõi Chiến Đấu"));
-            lore.add(ColorUtil.color("&c- 80% &7Tốc độ đào mỏ (Bị phế Cúp)"));
+            lore.add(ColorUtil.color("&7* Nghá» chuyĂªn dá»¥ng Ä‘Ă¡nh Boss Ä‘i áº£i."));
+            lore.add(ColorUtil.color("&a+ 150% &7SĂ¡t thÆ°Æ¡ng Ká»¹ nÄƒng VÅ© khĂ­"));
+            lore.add(ColorUtil.color("&a+ Tá»‘i Æ°u hĂ³a 100% &7LĂµi Chiáº¿n Äáº¥u"));
+            lore.add(ColorUtil.color("&c- 80% &7Tá»‘c Ä‘á»™ Ä‘Ă o má» (Bá»‹ pháº¿ CĂºp)"));
         } else if (clazz == ElysiumClass.FREELANCER) {
-            lore.add(ColorUtil.color("&7* Dành cho người chơi hệ Cày Đơn Độc (Solo)."));
-            lore.add(ColorUtil.color("&e+ 100% &7Sát thương chiến đấu (Bình thường)"));
-            lore.add(ColorUtil.color("&e+ 100% &7Tốc độ đào mỏ (Bình thường)"));
-            lore.add(ColorUtil.color("&7Không có buff đột biến nào."));
+            lore.add(ColorUtil.color("&7* DĂ nh cho ngÆ°á»i chÆ¡i há»‡ CĂ y ÄÆ¡n Äá»™c (Solo)."));
+            lore.add(ColorUtil.color("&e+ 100% &7SĂ¡t thÆ°Æ¡ng chiáº¿n Ä‘áº¥u (BĂ¬nh thÆ°á»ng)"));
+            lore.add(ColorUtil.color("&e+ 100% &7Tá»‘c Ä‘á»™ Ä‘Ă o má» (BĂ¬nh thÆ°á»ng)"));
+            lore.add(ColorUtil.color("&7KhĂ´ng cĂ³ buff Ä‘á»™t biáº¿n nĂ o."));
         }
         
         lore.add("");
         if (isCurrent) {
-            lore.add(ColorUtil.color("&a&l[ ĐANG CHỌN ]"));
-            meta.addEnchant(org.bukkit.enchantments.Enchantment.OXYGEN, 1, true);
+            lore.add(ColorUtil.color("&a&l[ ÄANG CHá»ŒN ]"));
+            meta.addEnchant(org.bukkit.enchantments.Enchantment.RESPIRATION, 1, true);
             meta.addItemFlags(org.bukkit.inventory.ItemFlag.HIDE_ENCHANTS);
         } else {
-            lore.add(ColorUtil.color("&eNhấp để chuyển sang nghề này."));
+            lore.add(ColorUtil.color("&eNháº¥p Ä‘á»ƒ chuyá»ƒn sang nghá» nĂ y."));
             if (currentClass != ElysiumClass.NONE) {
-                lore.add(ColorUtil.color("&c(Tốn phí: 50,000 Bạc)")); // Tam thoi tru tien Bac de test
+                lore.add(ColorUtil.color("&c(Tá»‘n phĂ­: 50,000 Báº¡c)")); // Tam thoi tru tien Bac de test
             }
         }
         
@@ -111,7 +111,7 @@ public class LifeClassGui implements Listener {
         if (target != null && target != current) {
             // Tam thoi chua tich hop tru tien neu la chuyen doi tu nghe khac (Bo qua logic tru tien o day de test truoc)
             plugin.getClassManager().setPlayerClass(p, target);
-            p.sendMessage(ColorUtil.color("&aBạn đã chuyển nghề thành: " + target.getColor() + "&l" + target.getDisplayName()));
+            p.sendMessage(ColorUtil.color("&aBáº¡n Ä‘Ă£ chuyá»ƒn nghá» thĂ nh: " + target.getColor() + "&l" + target.getDisplayName()));
             p.closeInventory();
         }
     }
