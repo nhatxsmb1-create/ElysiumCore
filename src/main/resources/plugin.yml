@@ -26,5 +26,3 @@ permissions:
   elysium.profile:
     description: View own profile
     default: true
-  lifeclass:
-    description: Chon Nghe Nghiep
