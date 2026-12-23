@@ -10,7 +10,7 @@ database:
     port: 3306
     database: elysium
     username: root
-    password: ""
+    password: ""  # set your MySQL password here if database.type=mysql
     pool-size: 10
 
 defaults:
